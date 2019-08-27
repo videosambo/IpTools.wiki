@@ -2,4 +2,4 @@
 
 Table of content:
 * [Usage of booter](https://github.com/videosambo/IpTools/wiki/Booter)
-* ![https://github.com/videosambo/IpTools/wiki/_new](Usage of WHOIS and DNS Record lookup)
+* [Usage of WHOIS Search and DNS Record Search](https://github.com/videosambo/IpTools/wiki/WHOIS-and-DNS-lookup)
