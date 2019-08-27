@@ -6,6 +6,7 @@ Table of content:
 * [Usage of converter](https://github.com/videosambo/IpTools/wiki/Converter)
 * [Usage of IP Scanner](https://github.com/videosambo/IpTools/wiki/IP-Scanner)
 * [About Console window](https://github.com/videosambo/IpTools/wiki/Console)
+* [Other Tabs](https://github.com/videosambo/IpTools/wiki/Other-tabs)
 
 
 ## About IP Tools
