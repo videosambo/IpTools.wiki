@@ -1,6 +1,6 @@
 ## Usage of Booter
 
-Disclaimer: I take no responsibility for abuse use of booter of IP Tools! Before using, ask permission to send packets to certain host to prevent further problems.
+Disclaimer: I take no responsibility for abuse use of booter of IP Tools! Before using, ask permission to send packets to certain host to prevent further problems. Sending packets like this can be seen as denial of service!
 
 This booter can send TCP and UDP packets to certain host with packet count and packet ack.
 
