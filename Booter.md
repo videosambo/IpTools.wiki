@@ -1,6 +1,8 @@
 ## Usage of Booter
 
+Disclaimer: I take no responsibility for abuse use of booter of IP Tools! Before using, ask permission to send packets to certain host to prevent further problems.
 
+This booter can send TCP and UDP packets to certain host with packet count and packet ack.
 
 ### Protocol
 
